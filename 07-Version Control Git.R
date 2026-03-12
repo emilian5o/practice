@@ -44,3 +44,5 @@ summary(out.nb)
 #Open RStudio again
 #Pull your code (in case you made changes elsewhere)
 #Continue your work!
+git config --global user.name "emilian5o"
+git config --global user.email emilian5o@hotmail.com
